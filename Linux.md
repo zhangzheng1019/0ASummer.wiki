@@ -3,34 +3,7 @@
 - `df -h`：查看系统所在内存
 - `fdisk -l`: 查看内存
 - `grep`：全面搜索正则表达式并把行打印出来）是一种强大的文本搜索工具，它能使用正则表达式搜索文本，并把匹配的行打印出来。
-  ```
-- `grep` 参数
-- -a 不要忽略二进制数据。
-- -A<显示列数> 除了显示符合范本样式的那一行之外，并显示该行之后的内容。
-- -b 在显示符合范本样式的那一行之外，并显示该行之前的内容。
-- -c 计算符合范本样式的列数。
-- -C<显示列数>或-<显示列数>  除了显示符合范本样式的那一列之外，并显示该列之前后的内容。
-- -d<进行动作> 当指定要查找的是目录而非文件时，必须使用这项参数，否则grep命令将回报信息并停止动作。
-- -e<范本样式> 指定字符串作为查找文件内容的范本样式。
-- -E 将范本样式为延伸的普通表示法来使用，意味着使用能使用扩展正则表达式。
-- -f<范本文件> 指定范本文件，其内容有一个或多个范本样式，让grep查找符合范本条件的文件内容，格式为每一列的范本样式。
-- -F 将范本样式视为固定字符串的列表。
-- -G 将范本样式视为普通的表示法来使用。
-- -h 在显示符合范本样式的那一列之前，不标示该列所属的文件名称。
-- -H 在显示符合范本样式的那一列之前，标示该列的文件名称。
-- -i 忽略字符大小写的差别。
-- -l 列出文件内容符合指定的范本样式的文件名称。
-- -L 列出文件内容不符合指定的范本样式的文件名称。
-- -n 在显示符合范本样式的那一列之前，标示出该列的编号。
-- -q 不显示任何信息。
-- -R/-r 此参数的效果和指定“-d recurse”参数相同。
-- -s 不显示错误信息。
-- -v 反转查找。
-- -w 只显示全字符合的列。
-- -x 只显示全列符合的列。
-- -y 此参数效果跟“-i”相同。
-- -o 只输出文件中匹配到的部分。
-  ```
+  
 - `rm` 删除
 ```
 1. -f, --force    忽略不存在的文件，从不给出提示。
@@ -57,4 +30,27 @@ tar –xvf file.tar       // 解压 tar包
 tar -zxvf file.tar.gz    // 解压tar.gz  
 tar -jxvf file.tar.bz2   // 解压 tar.bz2  
 tar –Zxvf file.tar.Z    // 解压tar.Z  
+```
+
+- `scp`
+```
+注意: ipv6地址用方括号[]包起来
+1. 从服务器下载文件
+  scp username@servername:/path/filename /tmp/local_destination
+  例如scp codinglog@192.168.0.101:/home/kimi/test.txt  把192.168.0.101上的/home/kimi/test.txt
+  的文件下载到 /tmp/local_destination
+2. 上传本地文件到服务器
+  scp /path/local_filename username@servername:/path  
+  例如scp /var/www/test.php  codinglog@192.168.0.101:/var/www/  把本机/var/www/目录下的test.php文件
+  上传到192.168.0.101这台服务器上的/var/www/目录中
+  
+3. 从服务器下载整个目录
+      scp -r username@servername:remote_dir/ /tmp/local_dir 
+    例如:scp -r codinglog@192.168.0.101 /home/kimi/test  /tmp/local_dir
+  
+4. 上传目录到服务器
+      scp  -r /tmp/local_dir username@servername:remote_dir
+      例如：
+      scp -r test      codinglog@192.168.0.101:/var/www/   把当前目录下的test目录上传到服务器
+      的/var/www/ 目录
 ```
