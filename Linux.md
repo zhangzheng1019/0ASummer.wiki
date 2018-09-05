@@ -34,7 +34,12 @@ tar –Zxvf file.tar.Z    // 解压tar.Z
 
 - `scp`
 ```
-注意: ipv6地址用方括号[]包起来
+注意:
+ ipv6地址用方括号[]包起来
+ 服务器端口有改动 使用方法
+ 上传文件到服务器
+ scp -P <端口号>  /path/local_filename username@servername:/path  
+
 1. 从服务器下载文件
   scp username@servername:/path/filename /tmp/local_destination
   例如scp codinglog@192.168.0.101:/home/kimi/test.txt  把192.168.0.101上的/home/kimi/test.txt
