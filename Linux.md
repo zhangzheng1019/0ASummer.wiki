@@ -64,3 +64,19 @@ tar –Zxvf file.tar.Z    // 解压tar.Z
       scp -r test      codinglog@192.168.0.101:/var/www/   把当前目录下的test目录上传到服务器
       的/var/www/ 目录
 ```
+
+- `crontab`
+> 定时器任务
+```
+# .---------------- minute (0 - 59)  
+# |  .------------- hour (0 - 23)  
+# |  |  .---------- day of month (1 - 31)  
+# |  |  |  .------- month (1 - 12) OR jan,feb,mar,apr ...  
+# |  |  |  |  .---- day of week (0 - 6) (Sunday=0 or 7) OR sun,mon,tue,wed,thu,fri,sat  
+# |  |  |  |  |  
+# *  *  *  *  * user-name command to be executed  
+从左至右，每个*分别代表分 时 日 月 周 最后为要执行的命令  
+
+crontab -l: 查看任务列表
+crontab -e: 可以写入定时任务 
+```
