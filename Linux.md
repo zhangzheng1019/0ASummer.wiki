@@ -1,5 +1,10 @@
 
 ## Linux
+- `openvpn `
+  ```
+   openvpn --config xxx.ovpn ,执行这个openvpn 
+   openvpn --config xxx.ovpn & ,在后台一直执行这个openvpn 
+  ```
 - `ps `命令能够给出当前系统中进程的快照。它能捕获系统在某一事件的进程状态
   ```
    ps ax :  a->all , x->显示没有控制终端的进程。
