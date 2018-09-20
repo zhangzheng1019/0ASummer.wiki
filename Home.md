@@ -4,3 +4,8 @@
 - [Linux](https://github.com/zhangzheng1019/0ASummer/wiki/Linux)
 - [Vi/Vim](https://github.com/zhangzheng1019/0ASummer/wiki/Vi-Vim)
 - [Vue](https://github.com/zhangzheng1019/0ASummer/wiki/Vue)
+
+## Other
+* 记 一次 MySQL 主从配置操作  
+  - 原理: https://segmentfault.com/a/1190000008663001  
+  - 实战: https://segmentfault.com/a/1190000008663587  
