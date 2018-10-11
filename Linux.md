@@ -89,4 +89,6 @@ tar –Zxvf file.tar.Z    // 解压tar.Z
 
 crontab -l: 查看任务列表
 crontab -e: 可以写入定时任务 
+
+日志目录: /var/spool/mail/<用户名称>
 ```
