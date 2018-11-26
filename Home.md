@@ -4,6 +4,7 @@
 - [Linux](https://github.com/zhangzheng1019/0ASummer/wiki/Linux)
 - [Vi/Vim](https://github.com/zhangzheng1019/0ASummer/wiki/Vi-Vim)
 - [Vue](https://github.com/zhangzheng1019/0ASummer/wiki/Vue)
+- [MySQL](https://github.com/zhangzheng1019/0ASummer/wiki/MySQL)
 
 ## Other
 * 记 一次 MySQL 主从配置操作  
