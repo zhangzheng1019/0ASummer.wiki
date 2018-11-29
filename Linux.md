@@ -1,5 +1,10 @@
 
 ## Linux
+- 修改服务器日期
+  ```
+  cp /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
+  hwclock
+  ```
 - `openvpn `
   ```
    openvpn --config xxx.ovpn ,执行这个openvpn 
@@ -50,8 +55,8 @@ tar –Zxvf file.tar.Z    // 解压tar.Z
   
    ```
     服务器端口默认为22 ,若有改动 使用方法
-    上传文件到服务器 
-    scp -P <端口号>  /path/local_filename username@servername:/path   
+    上传文件到服务器<ssh 同理> 
+    scp -p <端口号>  /path/local_filename username@servername:/path   
    ```
 
 ```
