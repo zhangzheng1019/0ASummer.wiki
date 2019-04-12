@@ -1,5 +1,9 @@
 
 ## Linux
+- 带宽性能测试 `iperf`
+- 网络丢包 `mtr`
+- 做api响应时间测试 `httping`
+  
 - 修改服务器日期
   ```
   cp /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
