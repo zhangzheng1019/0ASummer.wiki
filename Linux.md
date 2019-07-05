@@ -6,6 +6,13 @@ mount /dev/sdb /mnt
 cp /mnt/x1005_ivicertonms.sh /ivicfg/etc/
 umount /mnt
 ```
+- ssh中好用的 上传下载文件（只支持文件）
+```
+安装 rz 和 sz  命令
+# yum install lrzsz
+# rz     上传
+# sz filename1 filename2   下载 
+```
 
 - 带宽性能测试 `iperf`
 - 网络丢包 `mtr`
