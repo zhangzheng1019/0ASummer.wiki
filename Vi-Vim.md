@@ -1,5 +1,12 @@
 
 ## Vim/Vi 
+- set ff=unix    // 修改为unix
+- set tabstop=4  // 制表符 tab键 为4
+- set shiftwidth=4 // 回车 缩进 4
+- syntax on   // 语法高亮
+
+
+
 1. 命令模式 ：  无论在任何模式下只要按一下[Esc]键都可以返回命令模式。在命令模式中输入字幕“i”就可以进入vi的输入模式编辑文件。
 2. 输入模式
 ```
