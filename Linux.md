@@ -1,5 +1,8 @@
 
 ## Linux
+- 查看当前目录大小 
+`du -h --max-depth=1   这个参数就是目录层数的意思`
+
 - 将/dev/sdb 挂载到 mnt
 ```
 mount /dev/sdb /mnt
