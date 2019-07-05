@@ -10,9 +10,15 @@ umount /mnt
 ```
 安装 rz 和 sz  命令
 # yum install lrzsz
+# sz filename1 filename2   下载多文件
+# sz dir/*     下载dir下的文件夹
+
 # rz     上传
-# sz filename1 filename2   下载 
+注意：单独用rz会有两个问题：上传中断、上传文件变化（md5不同），解决办法是上传是用rz -be，并且去掉弹出的对话框中“Upload files as ASCII”前的勾选。
+-b binary 用binary的方式上传下载，不解释字符为ascii
+-e 强制escape 所有控制字符，比如Ctrl+x，DEL等。
 ```
+
 
 - 带宽性能测试 `iperf`
 - 网络丢包 `mtr`
