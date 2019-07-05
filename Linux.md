@@ -1,5 +1,12 @@
 
 ## Linux
+- 将/dev/sdb 挂载到 mnt
+```
+mount /dev/sdb /mnt
+cp /mnt/x1005_ivicertonms.sh /ivicfg/etc/
+umount /mnt
+```
+
 - 带宽性能测试 `iperf`
 - 网络丢包 `mtr`
 - 做api响应时间测试 `httping`
@@ -102,4 +109,6 @@ crontab -l: 查看任务列表
 crontab -e: 可以写入定时任务 
 
 日志目录: /var/spool/mail/<用户名称>
+
 ```
+- crontab file > rc.local     重启之后写入定时任务中
