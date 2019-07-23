@@ -23,8 +23,8 @@ umount /mnt
 ```
 
 
-- 带宽性能测试 `iperf`
-- 网络丢包 `mtr`
+- 带宽性能测试 `iperf`   `yum install iperf`  
+- 网络丢包 `mtr`  `yum install mtr`  
 - 做api响应时间测试 `httping`
   > 类似 ping , 但是走的 tcp 协议，而不是 icmp 协议，结果不明显，也没有趋势图，结果可读性差
 - smokeping
