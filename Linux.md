@@ -6,7 +6,7 @@
 - 将/dev/sdb 挂载到 mnt
 ```
 mount /dev/sdb /mnt
-cp /mnt/x1005_ivicertonms.sh /ivicfg/etc/
+cp /mnt/bash.sh /etc/
 umount /mnt
 ```
 - ssh中好用的 上传下载文件（只支持文件）
