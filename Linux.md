@@ -1,5 +1,9 @@
 
 ## Linux
+
+- cat
+`cat xx.txt >> old.txt`  将文件追加到old.txt文件中
+`cat xx.txt > old.txt ` xx.txt覆盖old.txt文件
 - 查看当前目录大小 
 `du -h --max-depth=1   这个参数就是目录层数的意思`
 
