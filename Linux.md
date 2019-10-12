@@ -26,7 +26,7 @@ umount /mnt
 -e 强制escape 所有控制字符，比如Ctrl+x，DEL等。
 ```
 
-
+- cpu `mpstat` `yum install sysstat`  
 - 带宽性能测试 `iperf`   `yum install iperf`  
 - 网络丢包 `mtr`  `yum install mtr`  
 - 做api响应时间测试 `httping`
