@@ -1,5 +1,13 @@
 
 ## Linux
+- nohup 
+```
+// 后台执行下载任务
+nohup wget http://www.baidu.com >log 2>&1 & 
+
+ps -ef |grep wget
+
+```
 
 - cat
 `cat xx.txt >> old.txt`  将文件追加到old.txt文件中
